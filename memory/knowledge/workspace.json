@@ -1,0 +1,26 @@
+{
+  "id": "workspace",
+  "kind": "architecture",
+  "title": "Research OS Desktop",
+  "summary": "Local Windows research workspace with narrowly scoped provider and computation adapters.",
+  "facts": [
+    "Research questions are sent only after per-round public-data confirmation.",
+    "Meetings collect responses independently before publishing them together.",
+    "A pending plan requires user approval. Model responses are not executable input.",
+    "Stable role IDs link chat authors and experiment owners to editable workspace names. Names are sent only with per-round opt-in.",
+    "Runtime storage and tests use distinct profiles."
+  ],
+  "tags": ["desktop", "privacy", "execution"],
+  "source_paths": [
+    "src/shared/contracts.ts",
+    "src/core/workspace.ts",
+    "src/main/service.ts",
+    "src/ui/settings.tsx",
+    "tests/core.test.ts",
+    "src/main/compute.ts",
+    "tests/desktop.mjs",
+    "docs/architecture.md"
+  ],
+  "updated_at": "2027-01-01",
+  "staleness_policy": "Review and update when a listed source or its tests change."
+}

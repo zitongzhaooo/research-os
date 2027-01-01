@@ -1,0 +1,42 @@
+{
+  "name": "research-os-desktop",
+  "productName": "Research OS",
+  "version": "0.1.0-alpha.2",
+  "description": "Local-first desktop workspace for research conversations and reproducible experiments",
+  "private": true,
+  "license": "MIT",
+  "main": "dist/main.cjs",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "start": "npm run build && electron .",
+    "typecheck": "tsc --noEmit",
+    "test": "tsx --test tests/*.test.ts",
+    "format": "prettier --write .",
+    "check": "prettier --check . && npm run typecheck && npm test && npm run build",
+    "smoke": "npm run build && node tests/desktop.mjs",
+    "package:win": "npm run build && node scripts/package.mjs"
+  },
+  "devDependencies": {
+    "@electron/packager": "20.3.1",
+    "@resvg/resvg-js": "^2.6.2",
+    "@types/node": "^24.9.0",
+    "@types/react": "^19.2.0",
+    "@types/react-dom": "^19.2.0",
+    "electron": "45.8.3",
+    "esbuild": "0.28.2",
+    "lucide-react": "1.98.0",
+    "playwright-core": "1.66.1",
+    "prettier": "3.10.3",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "tsx": "^4.21.0",
+    "typescript": "~5.9.3",
+    "zod": "4.6.7"
+  },
+  "overrides": {
+    "glob": "15.0.14"
+  }
+}
